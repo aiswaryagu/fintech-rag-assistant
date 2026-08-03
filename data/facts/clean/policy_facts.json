@@ -1,0 +1,3996 @@
+{
+  "metadata": {
+    "corpus_snapshot_date": "2026-01-01",
+    "seed": 42,
+    "generator_version": "1.0.0",
+    "policies_per_category": 8,
+    "policies_with_history_per_category": 3,
+    "v2_fact_changes": 2
+  },
+  "documents": [
+    {
+      "doc_id": "CRE-0001-v1",
+      "policy_id": "CRE-0001",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CRE-0001-v2",
+      "policy_id": "CRE-0001",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "CRE-0001-v1"
+    },
+    {
+      "doc_id": "CRE-0002-v1",
+      "policy_id": "CRE-0002",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CRE-0002-v2",
+      "policy_id": "CRE-0002",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "CRE-0002-v1"
+    },
+    {
+      "doc_id": "CRE-0003-v1",
+      "policy_id": "CRE-0003",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CRE-0003-v2",
+      "policy_id": "CRE-0003",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "CRE-0003-v1"
+    },
+    {
+      "doc_id": "CRE-0004-v1",
+      "policy_id": "CRE-0004",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CRE-0005-v1",
+      "policy_id": "CRE-0005",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CRE-0006-v1",
+      "policy_id": "CRE-0006",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CRE-0007-v1",
+      "policy_id": "CRE-0007",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CRE-0008-v1",
+      "policy_id": "CRE-0008",
+      "category": "credit_cards",
+      "title": "Credit Card Terms and Conditions (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PER-0001-v1",
+      "policy_id": "PER-0001",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PER-0001-v2",
+      "policy_id": "PER-0001",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "PER-0001-v1"
+    },
+    {
+      "doc_id": "PER-0002-v1",
+      "policy_id": "PER-0002",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PER-0002-v2",
+      "policy_id": "PER-0002",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "PER-0002-v1"
+    },
+    {
+      "doc_id": "PER-0003-v1",
+      "policy_id": "PER-0003",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PER-0003-v2",
+      "policy_id": "PER-0003",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "PER-0003-v1"
+    },
+    {
+      "doc_id": "PER-0004-v1",
+      "policy_id": "PER-0004",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PER-0005-v1",
+      "policy_id": "PER-0005",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PER-0006-v1",
+      "policy_id": "PER-0006",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PER-0007-v1",
+      "policy_id": "PER-0007",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PER-0008-v1",
+      "policy_id": "PER-0008",
+      "category": "personal_loans",
+      "title": "Personal Loan Agreement Terms (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "OVE-0001-v1",
+      "policy_id": "OVE-0001",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "OVE-0001-v2",
+      "policy_id": "OVE-0001",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "OVE-0001-v1"
+    },
+    {
+      "doc_id": "OVE-0002-v1",
+      "policy_id": "OVE-0002",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "OVE-0002-v2",
+      "policy_id": "OVE-0002",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "OVE-0002-v1"
+    },
+    {
+      "doc_id": "OVE-0003-v1",
+      "policy_id": "OVE-0003",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "OVE-0003-v2",
+      "policy_id": "OVE-0003",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "OVE-0003-v1"
+    },
+    {
+      "doc_id": "OVE-0004-v1",
+      "policy_id": "OVE-0004",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "OVE-0005-v1",
+      "policy_id": "OVE-0005",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "OVE-0006-v1",
+      "policy_id": "OVE-0006",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "OVE-0007-v1",
+      "policy_id": "OVE-0007",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "OVE-0008-v1",
+      "policy_id": "OVE-0008",
+      "category": "overdrafts",
+      "title": "Overdraft Facility Terms (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "SAV-0001-v1",
+      "policy_id": "SAV-0001",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "SAV-0001-v2",
+      "policy_id": "SAV-0001",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "SAV-0001-v1"
+    },
+    {
+      "doc_id": "SAV-0002-v1",
+      "policy_id": "SAV-0002",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "SAV-0002-v2",
+      "policy_id": "SAV-0002",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "SAV-0002-v1"
+    },
+    {
+      "doc_id": "SAV-0003-v1",
+      "policy_id": "SAV-0003",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "SAV-0003-v2",
+      "policy_id": "SAV-0003",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "SAV-0003-v1"
+    },
+    {
+      "doc_id": "SAV-0004-v1",
+      "policy_id": "SAV-0004",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "SAV-0005-v1",
+      "policy_id": "SAV-0005",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "SAV-0006-v1",
+      "policy_id": "SAV-0006",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "SAV-0007-v1",
+      "policy_id": "SAV-0007",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "SAV-0008-v1",
+      "policy_id": "SAV-0008",
+      "category": "savings_accounts",
+      "title": "Savings Account Terms (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CUR-0001-v1",
+      "policy_id": "CUR-0001",
+      "category": "current_accounts",
+      "title": "Current Account Terms (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CUR-0001-v2",
+      "policy_id": "CUR-0001",
+      "category": "current_accounts",
+      "title": "Current Account Terms (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "CUR-0001-v1"
+    },
+    {
+      "doc_id": "CUR-0002-v1",
+      "policy_id": "CUR-0002",
+      "category": "current_accounts",
+      "title": "Current Account Terms (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CUR-0002-v2",
+      "policy_id": "CUR-0002",
+      "category": "current_accounts",
+      "title": "Current Account Terms (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "CUR-0002-v1"
+    },
+    {
+      "doc_id": "CUR-0003-v1",
+      "policy_id": "CUR-0003",
+      "category": "current_accounts",
+      "title": "Current Account Terms (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CUR-0003-v2",
+      "policy_id": "CUR-0003",
+      "category": "current_accounts",
+      "title": "Current Account Terms (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "CUR-0003-v1"
+    },
+    {
+      "doc_id": "CUR-0004-v1",
+      "policy_id": "CUR-0004",
+      "category": "current_accounts",
+      "title": "Current Account Terms (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CUR-0005-v1",
+      "policy_id": "CUR-0005",
+      "category": "current_accounts",
+      "title": "Current Account Terms (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CUR-0006-v1",
+      "policy_id": "CUR-0006",
+      "category": "current_accounts",
+      "title": "Current Account Terms (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CUR-0007-v1",
+      "policy_id": "CUR-0007",
+      "category": "current_accounts",
+      "title": "Current Account Terms (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CUR-0008-v1",
+      "policy_id": "CUR-0008",
+      "category": "current_accounts",
+      "title": "Current Account Terms (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PAY-0001-v1",
+      "policy_id": "PAY-0001",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PAY-0001-v2",
+      "policy_id": "PAY-0001",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "PAY-0001-v1"
+    },
+    {
+      "doc_id": "PAY-0002-v1",
+      "policy_id": "PAY-0002",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PAY-0002-v2",
+      "policy_id": "PAY-0002",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "PAY-0002-v1"
+    },
+    {
+      "doc_id": "PAY-0003-v1",
+      "policy_id": "PAY-0003",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PAY-0003-v2",
+      "policy_id": "PAY-0003",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "PAY-0003-v1"
+    },
+    {
+      "doc_id": "PAY-0004-v1",
+      "policy_id": "PAY-0004",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PAY-0005-v1",
+      "policy_id": "PAY-0005",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PAY-0006-v1",
+      "policy_id": "PAY-0006",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PAY-0007-v1",
+      "policy_id": "PAY-0007",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "PAY-0008-v1",
+      "policy_id": "PAY-0008",
+      "category": "payment_disputes",
+      "title": "Payment Dispute Procedure (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CHA-0001-v1",
+      "policy_id": "CHA-0001",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CHA-0001-v2",
+      "policy_id": "CHA-0001",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "CHA-0001-v1"
+    },
+    {
+      "doc_id": "CHA-0002-v1",
+      "policy_id": "CHA-0002",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CHA-0002-v2",
+      "policy_id": "CHA-0002",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "CHA-0002-v1"
+    },
+    {
+      "doc_id": "CHA-0003-v1",
+      "policy_id": "CHA-0003",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CHA-0003-v2",
+      "policy_id": "CHA-0003",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "CHA-0003-v1"
+    },
+    {
+      "doc_id": "CHA-0004-v1",
+      "policy_id": "CHA-0004",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CHA-0005-v1",
+      "policy_id": "CHA-0005",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CHA-0006-v1",
+      "policy_id": "CHA-0006",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CHA-0007-v1",
+      "policy_id": "CHA-0007",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "CHA-0008-v1",
+      "policy_id": "CHA-0008",
+      "category": "chargebacks",
+      "title": "Chargeback Procedure (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "FRA-0001-v1",
+      "policy_id": "FRA-0001",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "FRA-0001-v2",
+      "policy_id": "FRA-0001",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "FRA-0001-v1"
+    },
+    {
+      "doc_id": "FRA-0002-v1",
+      "policy_id": "FRA-0002",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "FRA-0002-v2",
+      "policy_id": "FRA-0002",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "FRA-0002-v1"
+    },
+    {
+      "doc_id": "FRA-0003-v1",
+      "policy_id": "FRA-0003",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "FRA-0003-v2",
+      "policy_id": "FRA-0003",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "FRA-0003-v1"
+    },
+    {
+      "doc_id": "FRA-0004-v1",
+      "policy_id": "FRA-0004",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "FRA-0005-v1",
+      "policy_id": "FRA-0005",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "FRA-0006-v1",
+      "policy_id": "FRA-0006",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "FRA-0007-v1",
+      "policy_id": "FRA-0007",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "FRA-0008-v1",
+      "policy_id": "FRA-0008",
+      "category": "fraud_reporting",
+      "title": "Fraud Reporting Procedure (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "COM-0001-v1",
+      "policy_id": "COM-0001",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "COM-0001-v2",
+      "policy_id": "COM-0001",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "COM-0001-v1"
+    },
+    {
+      "doc_id": "COM-0002-v1",
+      "policy_id": "COM-0002",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "COM-0002-v2",
+      "policy_id": "COM-0002",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "COM-0002-v1"
+    },
+    {
+      "doc_id": "COM-0003-v1",
+      "policy_id": "COM-0003",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "COM-0003-v2",
+      "policy_id": "COM-0003",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "COM-0003-v1"
+    },
+    {
+      "doc_id": "COM-0004-v1",
+      "policy_id": "COM-0004",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "COM-0005-v1",
+      "policy_id": "COM-0005",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "COM-0006-v1",
+      "policy_id": "COM-0006",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "COM-0007-v1",
+      "policy_id": "COM-0007",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "COM-0008-v1",
+      "policy_id": "COM-0008",
+      "category": "complaints",
+      "title": "Complaints Handling Procedure (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "VUL-0001-v1",
+      "policy_id": "VUL-0001",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (1)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "VUL-0001-v2",
+      "policy_id": "VUL-0001",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (1)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "VUL-0001-v1"
+    },
+    {
+      "doc_id": "VUL-0002-v1",
+      "policy_id": "VUL-0002",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (2)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "VUL-0002-v2",
+      "policy_id": "VUL-0002",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (2)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "VUL-0002-v1"
+    },
+    {
+      "doc_id": "VUL-0003-v1",
+      "policy_id": "VUL-0003",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (3)",
+      "version": 1,
+      "valid_from": "2024-01-02",
+      "valid_to": "2025-01-01",
+      "status": "superseded",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "VUL-0003-v2",
+      "policy_id": "VUL-0003",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (3)",
+      "version": 2,
+      "valid_from": "2025-01-02",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": "VUL-0003-v1"
+    },
+    {
+      "doc_id": "VUL-0004-v1",
+      "policy_id": "VUL-0004",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (4)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "VUL-0005-v1",
+      "policy_id": "VUL-0005",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (5)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "VUL-0006-v1",
+      "policy_id": "VUL-0006",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (6)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "VUL-0007-v1",
+      "policy_id": "VUL-0007",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (7)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    },
+    {
+      "doc_id": "VUL-0008-v1",
+      "policy_id": "VUL-0008",
+      "category": "vulnerable_customer_support",
+      "title": "Vulnerable Customer Support Guidance (8)",
+      "version": 1,
+      "valid_from": "2025-07-05",
+      "valid_to": null,
+      "status": "current",
+      "supersedes_doc_id": null
+    }
+  ],
+  "facts": [
+    {
+      "fact_id": "CRE-0001-v1-F01",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v1",
+      "fact_key": "purchase_apr",
+      "value": "25.9"
+    },
+    {
+      "fact_id": "CRE-0001-v1-F02",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v1",
+      "fact_key": "cash_advance_fee",
+      "value": "2.6"
+    },
+    {
+      "fact_id": "CRE-0001-v1-F03",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v1",
+      "fact_key": "late_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "CRE-0001-v1-F04",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v1",
+      "fact_key": "annual_fee",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "CRE-0001-v1-F05",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v1",
+      "fact_key": "foreign_transaction_fee",
+      "value": "1.4"
+    },
+    {
+      "fact_id": "CRE-0001-v2-F01",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v2",
+      "fact_key": "purchase_apr",
+      "value": "25.4"
+    },
+    {
+      "fact_id": "CRE-0001-v2-F02",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v2",
+      "fact_key": "cash_advance_fee",
+      "value": "2.6"
+    },
+    {
+      "fact_id": "CRE-0001-v2-F03",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v2",
+      "fact_key": "late_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "CRE-0001-v2-F04",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v2",
+      "fact_key": "annual_fee",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "CRE-0001-v2-F05",
+      "policy_id": "CRE-0001",
+      "doc_id": "CRE-0001-v2",
+      "fact_key": "foreign_transaction_fee",
+      "value": "1.1"
+    },
+    {
+      "fact_id": "CRE-0002-v1-F01",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v1",
+      "fact_key": "purchase_apr",
+      "value": "19.9"
+    },
+    {
+      "fact_id": "CRE-0002-v1-F02",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v1",
+      "fact_key": "cash_advance_fee",
+      "value": "3.1"
+    },
+    {
+      "fact_id": "CRE-0002-v1-F03",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v1",
+      "fact_key": "late_payment_fee",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "CRE-0002-v1-F04",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v1",
+      "fact_key": "annual_fee",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CRE-0002-v1-F05",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v1",
+      "fact_key": "foreign_transaction_fee",
+      "value": "2.1"
+    },
+    {
+      "fact_id": "CRE-0002-v2-F01",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v2",
+      "fact_key": "purchase_apr",
+      "value": "19.9"
+    },
+    {
+      "fact_id": "CRE-0002-v2-F02",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v2",
+      "fact_key": "cash_advance_fee",
+      "value": "3.1"
+    },
+    {
+      "fact_id": "CRE-0002-v2-F03",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v2",
+      "fact_key": "late_payment_fee",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "CRE-0002-v2-F04",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v2",
+      "fact_key": "annual_fee",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "CRE-0002-v2-F05",
+      "policy_id": "CRE-0002",
+      "doc_id": "CRE-0002-v2",
+      "fact_key": "foreign_transaction_fee",
+      "value": "1.9"
+    },
+    {
+      "fact_id": "CRE-0003-v1-F01",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v1",
+      "fact_key": "purchase_apr",
+      "value": "22.0"
+    },
+    {
+      "fact_id": "CRE-0003-v1-F02",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v1",
+      "fact_key": "cash_advance_fee",
+      "value": "4.7"
+    },
+    {
+      "fact_id": "CRE-0003-v1-F03",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v1",
+      "fact_key": "late_payment_fee",
+      "value": "12.00"
+    },
+    {
+      "fact_id": "CRE-0003-v1-F04",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v1",
+      "fact_key": "annual_fee",
+      "value": "95.00"
+    },
+    {
+      "fact_id": "CRE-0003-v1-F05",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v1",
+      "fact_key": "foreign_transaction_fee",
+      "value": "1.7"
+    },
+    {
+      "fact_id": "CRE-0003-v2-F01",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v2",
+      "fact_key": "purchase_apr",
+      "value": "22.0"
+    },
+    {
+      "fact_id": "CRE-0003-v2-F02",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v2",
+      "fact_key": "cash_advance_fee",
+      "value": "4.9"
+    },
+    {
+      "fact_id": "CRE-0003-v2-F03",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v2",
+      "fact_key": "late_payment_fee",
+      "value": "12.00"
+    },
+    {
+      "fact_id": "CRE-0003-v2-F04",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v2",
+      "fact_key": "annual_fee",
+      "value": "95.00"
+    },
+    {
+      "fact_id": "CRE-0003-v2-F05",
+      "policy_id": "CRE-0003",
+      "doc_id": "CRE-0003-v2",
+      "fact_key": "foreign_transaction_fee",
+      "value": "1.2"
+    },
+    {
+      "fact_id": "CRE-0004-v1-F01",
+      "policy_id": "CRE-0004",
+      "doc_id": "CRE-0004-v1",
+      "fact_key": "purchase_apr",
+      "value": "20.0"
+    },
+    {
+      "fact_id": "CRE-0004-v1-F02",
+      "policy_id": "CRE-0004",
+      "doc_id": "CRE-0004-v1",
+      "fact_key": "cash_advance_fee",
+      "value": "4.6"
+    },
+    {
+      "fact_id": "CRE-0004-v1-F03",
+      "policy_id": "CRE-0004",
+      "doc_id": "CRE-0004-v1",
+      "fact_key": "late_payment_fee",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "CRE-0004-v1-F04",
+      "policy_id": "CRE-0004",
+      "doc_id": "CRE-0004-v1",
+      "fact_key": "annual_fee",
+      "value": "50.00"
+    },
+    {
+      "fact_id": "CRE-0004-v1-F05",
+      "policy_id": "CRE-0004",
+      "doc_id": "CRE-0004-v1",
+      "fact_key": "foreign_transaction_fee",
+      "value": "2.6"
+    },
+    {
+      "fact_id": "CRE-0005-v1-F01",
+      "policy_id": "CRE-0005",
+      "doc_id": "CRE-0005-v1",
+      "fact_key": "purchase_apr",
+      "value": "26.9"
+    },
+    {
+      "fact_id": "CRE-0005-v1-F02",
+      "policy_id": "CRE-0005",
+      "doc_id": "CRE-0005-v1",
+      "fact_key": "cash_advance_fee",
+      "value": "3.8"
+    },
+    {
+      "fact_id": "CRE-0005-v1-F03",
+      "policy_id": "CRE-0005",
+      "doc_id": "CRE-0005-v1",
+      "fact_key": "late_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "CRE-0005-v1-F04",
+      "policy_id": "CRE-0005",
+      "doc_id": "CRE-0005-v1",
+      "fact_key": "annual_fee",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CRE-0005-v1-F05",
+      "policy_id": "CRE-0005",
+      "doc_id": "CRE-0005-v1",
+      "fact_key": "foreign_transaction_fee",
+      "value": "2.1"
+    },
+    {
+      "fact_id": "CRE-0006-v1-F01",
+      "policy_id": "CRE-0006",
+      "doc_id": "CRE-0006-v1",
+      "fact_key": "purchase_apr",
+      "value": "28.0"
+    },
+    {
+      "fact_id": "CRE-0006-v1-F02",
+      "policy_id": "CRE-0006",
+      "doc_id": "CRE-0006-v1",
+      "fact_key": "cash_advance_fee",
+      "value": "4.0"
+    },
+    {
+      "fact_id": "CRE-0006-v1-F03",
+      "policy_id": "CRE-0006",
+      "doc_id": "CRE-0006-v1",
+      "fact_key": "late_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "CRE-0006-v1-F04",
+      "policy_id": "CRE-0006",
+      "doc_id": "CRE-0006-v1",
+      "fact_key": "annual_fee",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "CRE-0006-v1-F05",
+      "policy_id": "CRE-0006",
+      "doc_id": "CRE-0006-v1",
+      "fact_key": "foreign_transaction_fee",
+      "value": "2.4"
+    },
+    {
+      "fact_id": "CRE-0007-v1-F01",
+      "policy_id": "CRE-0007",
+      "doc_id": "CRE-0007-v1",
+      "fact_key": "purchase_apr",
+      "value": "19.4"
+    },
+    {
+      "fact_id": "CRE-0007-v1-F02",
+      "policy_id": "CRE-0007",
+      "doc_id": "CRE-0007-v1",
+      "fact_key": "cash_advance_fee",
+      "value": "3.1"
+    },
+    {
+      "fact_id": "CRE-0007-v1-F03",
+      "policy_id": "CRE-0007",
+      "doc_id": "CRE-0007-v1",
+      "fact_key": "late_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "CRE-0007-v1-F04",
+      "policy_id": "CRE-0007",
+      "doc_id": "CRE-0007-v1",
+      "fact_key": "annual_fee",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CRE-0007-v1-F05",
+      "policy_id": "CRE-0007",
+      "doc_id": "CRE-0007-v1",
+      "fact_key": "foreign_transaction_fee",
+      "value": "2.7"
+    },
+    {
+      "fact_id": "CRE-0008-v1-F01",
+      "policy_id": "CRE-0008",
+      "doc_id": "CRE-0008-v1",
+      "fact_key": "purchase_apr",
+      "value": "28.4"
+    },
+    {
+      "fact_id": "CRE-0008-v1-F02",
+      "policy_id": "CRE-0008",
+      "doc_id": "CRE-0008-v1",
+      "fact_key": "cash_advance_fee",
+      "value": "3.5"
+    },
+    {
+      "fact_id": "CRE-0008-v1-F03",
+      "policy_id": "CRE-0008",
+      "doc_id": "CRE-0008-v1",
+      "fact_key": "late_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "CRE-0008-v1-F04",
+      "policy_id": "CRE-0008",
+      "doc_id": "CRE-0008-v1",
+      "fact_key": "annual_fee",
+      "value": "50.00"
+    },
+    {
+      "fact_id": "CRE-0008-v1-F05",
+      "policy_id": "CRE-0008",
+      "doc_id": "CRE-0008-v1",
+      "fact_key": "foreign_transaction_fee",
+      "value": "1.3"
+    },
+    {
+      "fact_id": "PER-0001-v1-F01",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v1",
+      "fact_key": "representative_apr",
+      "value": "9.6"
+    },
+    {
+      "fact_id": "PER-0001-v1-F02",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v1",
+      "fact_key": "early_repayment_fee",
+      "value": "1.5"
+    },
+    {
+      "fact_id": "PER-0001-v1-F03",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v1",
+      "fact_key": "missed_payment_fee",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "PER-0001-v1-F04",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v1",
+      "fact_key": "max_loan_amount",
+      "value": "1000.00"
+    },
+    {
+      "fact_id": "PER-0001-v1-F05",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v1",
+      "fact_key": "min_loan_term_months",
+      "value": "24"
+    },
+    {
+      "fact_id": "PER-0001-v2-F01",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v2",
+      "fact_key": "representative_apr",
+      "value": "9.6"
+    },
+    {
+      "fact_id": "PER-0001-v2-F02",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v2",
+      "fact_key": "early_repayment_fee",
+      "value": "0.7"
+    },
+    {
+      "fact_id": "PER-0001-v2-F03",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v2",
+      "fact_key": "missed_payment_fee",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "PER-0001-v2-F04",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v2",
+      "fact_key": "max_loan_amount",
+      "value": "1000.00"
+    },
+    {
+      "fact_id": "PER-0001-v2-F05",
+      "policy_id": "PER-0001",
+      "doc_id": "PER-0001-v2",
+      "fact_key": "min_loan_term_months",
+      "value": "12"
+    },
+    {
+      "fact_id": "PER-0002-v1-F01",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v1",
+      "fact_key": "representative_apr",
+      "value": "8.2"
+    },
+    {
+      "fact_id": "PER-0002-v1-F02",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v1",
+      "fact_key": "early_repayment_fee",
+      "value": "1.9"
+    },
+    {
+      "fact_id": "PER-0002-v1-F03",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v1",
+      "fact_key": "missed_payment_fee",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "PER-0002-v1-F04",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v1",
+      "fact_key": "max_loan_amount",
+      "value": "25000.00"
+    },
+    {
+      "fact_id": "PER-0002-v1-F05",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v1",
+      "fact_key": "min_loan_term_months",
+      "value": "6"
+    },
+    {
+      "fact_id": "PER-0002-v2-F01",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v2",
+      "fact_key": "representative_apr",
+      "value": "7.6"
+    },
+    {
+      "fact_id": "PER-0002-v2-F02",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v2",
+      "fact_key": "early_repayment_fee",
+      "value": "1.9"
+    },
+    {
+      "fact_id": "PER-0002-v2-F03",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v2",
+      "fact_key": "missed_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "PER-0002-v2-F04",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v2",
+      "fact_key": "max_loan_amount",
+      "value": "25000.00"
+    },
+    {
+      "fact_id": "PER-0002-v2-F05",
+      "policy_id": "PER-0002",
+      "doc_id": "PER-0002-v2",
+      "fact_key": "min_loan_term_months",
+      "value": "6"
+    },
+    {
+      "fact_id": "PER-0003-v1-F01",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v1",
+      "fact_key": "representative_apr",
+      "value": "16.8"
+    },
+    {
+      "fact_id": "PER-0003-v1-F02",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v1",
+      "fact_key": "early_repayment_fee",
+      "value": "1.1"
+    },
+    {
+      "fact_id": "PER-0003-v1-F03",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v1",
+      "fact_key": "missed_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "PER-0003-v1-F04",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v1",
+      "fact_key": "max_loan_amount",
+      "value": "5000.00"
+    },
+    {
+      "fact_id": "PER-0003-v1-F05",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v1",
+      "fact_key": "min_loan_term_months",
+      "value": "24"
+    },
+    {
+      "fact_id": "PER-0003-v2-F01",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v2",
+      "fact_key": "representative_apr",
+      "value": "16.8"
+    },
+    {
+      "fact_id": "PER-0003-v2-F02",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v2",
+      "fact_key": "early_repayment_fee",
+      "value": "1.5"
+    },
+    {
+      "fact_id": "PER-0003-v2-F03",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v2",
+      "fact_key": "missed_payment_fee",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "PER-0003-v2-F04",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v2",
+      "fact_key": "max_loan_amount",
+      "value": "5000.00"
+    },
+    {
+      "fact_id": "PER-0003-v2-F05",
+      "policy_id": "PER-0003",
+      "doc_id": "PER-0003-v2",
+      "fact_key": "min_loan_term_months",
+      "value": "24"
+    },
+    {
+      "fact_id": "PER-0004-v1-F01",
+      "policy_id": "PER-0004",
+      "doc_id": "PER-0004-v1",
+      "fact_key": "representative_apr",
+      "value": "18.1"
+    },
+    {
+      "fact_id": "PER-0004-v1-F02",
+      "policy_id": "PER-0004",
+      "doc_id": "PER-0004-v1",
+      "fact_key": "early_repayment_fee",
+      "value": "1.5"
+    },
+    {
+      "fact_id": "PER-0004-v1-F03",
+      "policy_id": "PER-0004",
+      "doc_id": "PER-0004-v1",
+      "fact_key": "missed_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "PER-0004-v1-F04",
+      "policy_id": "PER-0004",
+      "doc_id": "PER-0004-v1",
+      "fact_key": "max_loan_amount",
+      "value": "10000.00"
+    },
+    {
+      "fact_id": "PER-0004-v1-F05",
+      "policy_id": "PER-0004",
+      "doc_id": "PER-0004-v1",
+      "fact_key": "min_loan_term_months",
+      "value": "6"
+    },
+    {
+      "fact_id": "PER-0005-v1-F01",
+      "policy_id": "PER-0005",
+      "doc_id": "PER-0005-v1",
+      "fact_key": "representative_apr",
+      "value": "7.8"
+    },
+    {
+      "fact_id": "PER-0005-v1-F02",
+      "policy_id": "PER-0005",
+      "doc_id": "PER-0005-v1",
+      "fact_key": "early_repayment_fee",
+      "value": "1.3"
+    },
+    {
+      "fact_id": "PER-0005-v1-F03",
+      "policy_id": "PER-0005",
+      "doc_id": "PER-0005-v1",
+      "fact_key": "missed_payment_fee",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "PER-0005-v1-F04",
+      "policy_id": "PER-0005",
+      "doc_id": "PER-0005-v1",
+      "fact_key": "max_loan_amount",
+      "value": "25000.00"
+    },
+    {
+      "fact_id": "PER-0005-v1-F05",
+      "policy_id": "PER-0005",
+      "doc_id": "PER-0005-v1",
+      "fact_key": "min_loan_term_months",
+      "value": "12"
+    },
+    {
+      "fact_id": "PER-0006-v1-F01",
+      "policy_id": "PER-0006",
+      "doc_id": "PER-0006-v1",
+      "fact_key": "representative_apr",
+      "value": "18.3"
+    },
+    {
+      "fact_id": "PER-0006-v1-F02",
+      "policy_id": "PER-0006",
+      "doc_id": "PER-0006-v1",
+      "fact_key": "early_repayment_fee",
+      "value": "1.1"
+    },
+    {
+      "fact_id": "PER-0006-v1-F03",
+      "policy_id": "PER-0006",
+      "doc_id": "PER-0006-v1",
+      "fact_key": "missed_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "PER-0006-v1-F04",
+      "policy_id": "PER-0006",
+      "doc_id": "PER-0006-v1",
+      "fact_key": "max_loan_amount",
+      "value": "5000.00"
+    },
+    {
+      "fact_id": "PER-0006-v1-F05",
+      "policy_id": "PER-0006",
+      "doc_id": "PER-0006-v1",
+      "fact_key": "min_loan_term_months",
+      "value": "24"
+    },
+    {
+      "fact_id": "PER-0007-v1-F01",
+      "policy_id": "PER-0007",
+      "doc_id": "PER-0007-v1",
+      "fact_key": "representative_apr",
+      "value": "11.8"
+    },
+    {
+      "fact_id": "PER-0007-v1-F02",
+      "policy_id": "PER-0007",
+      "doc_id": "PER-0007-v1",
+      "fact_key": "early_repayment_fee",
+      "value": "1.6"
+    },
+    {
+      "fact_id": "PER-0007-v1-F03",
+      "policy_id": "PER-0007",
+      "doc_id": "PER-0007-v1",
+      "fact_key": "missed_payment_fee",
+      "value": "15.00"
+    },
+    {
+      "fact_id": "PER-0007-v1-F04",
+      "policy_id": "PER-0007",
+      "doc_id": "PER-0007-v1",
+      "fact_key": "max_loan_amount",
+      "value": "5000.00"
+    },
+    {
+      "fact_id": "PER-0007-v1-F05",
+      "policy_id": "PER-0007",
+      "doc_id": "PER-0007-v1",
+      "fact_key": "min_loan_term_months",
+      "value": "24"
+    },
+    {
+      "fact_id": "PER-0008-v1-F01",
+      "policy_id": "PER-0008",
+      "doc_id": "PER-0008-v1",
+      "fact_key": "representative_apr",
+      "value": "6.5"
+    },
+    {
+      "fact_id": "PER-0008-v1-F02",
+      "policy_id": "PER-0008",
+      "doc_id": "PER-0008-v1",
+      "fact_key": "early_repayment_fee",
+      "value": "1.5"
+    },
+    {
+      "fact_id": "PER-0008-v1-F03",
+      "policy_id": "PER-0008",
+      "doc_id": "PER-0008-v1",
+      "fact_key": "missed_payment_fee",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "PER-0008-v1-F04",
+      "policy_id": "PER-0008",
+      "doc_id": "PER-0008-v1",
+      "fact_key": "max_loan_amount",
+      "value": "1000.00"
+    },
+    {
+      "fact_id": "PER-0008-v1-F05",
+      "policy_id": "PER-0008",
+      "doc_id": "PER-0008-v1",
+      "fact_key": "min_loan_term_months",
+      "value": "12"
+    },
+    {
+      "fact_id": "OVE-0001-v1-F01",
+      "policy_id": "OVE-0001",
+      "doc_id": "OVE-0001-v1",
+      "fact_key": "overdraft_fee_cap",
+      "value": "35.00"
+    },
+    {
+      "fact_id": "OVE-0001-v1-F02",
+      "policy_id": "OVE-0001",
+      "doc_id": "OVE-0001-v1",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "31.8"
+    },
+    {
+      "fact_id": "OVE-0001-v1-F03",
+      "policy_id": "OVE-0001",
+      "doc_id": "OVE-0001-v1",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "8.00"
+    },
+    {
+      "fact_id": "OVE-0001-v1-F04",
+      "policy_id": "OVE-0001",
+      "doc_id": "OVE-0001-v1",
+      "fact_key": "buffer_amount",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "OVE-0001-v2-F01",
+      "policy_id": "OVE-0001",
+      "doc_id": "OVE-0001-v2",
+      "fact_key": "overdraft_fee_cap",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "OVE-0001-v2-F02",
+      "policy_id": "OVE-0001",
+      "doc_id": "OVE-0001-v2",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "31.8"
+    },
+    {
+      "fact_id": "OVE-0001-v2-F03",
+      "policy_id": "OVE-0001",
+      "doc_id": "OVE-0001-v2",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "OVE-0001-v2-F04",
+      "policy_id": "OVE-0001",
+      "doc_id": "OVE-0001-v2",
+      "fact_key": "buffer_amount",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "OVE-0002-v1-F01",
+      "policy_id": "OVE-0002",
+      "doc_id": "OVE-0002-v1",
+      "fact_key": "overdraft_fee_cap",
+      "value": "30.00"
+    },
+    {
+      "fact_id": "OVE-0002-v1-F02",
+      "policy_id": "OVE-0002",
+      "doc_id": "OVE-0002-v1",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "35.3"
+    },
+    {
+      "fact_id": "OVE-0002-v1-F03",
+      "policy_id": "OVE-0002",
+      "doc_id": "OVE-0002-v1",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "8.00"
+    },
+    {
+      "fact_id": "OVE-0002-v1-F04",
+      "policy_id": "OVE-0002",
+      "doc_id": "OVE-0002-v1",
+      "fact_key": "buffer_amount",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "OVE-0002-v2-F01",
+      "policy_id": "OVE-0002",
+      "doc_id": "OVE-0002-v2",
+      "fact_key": "overdraft_fee_cap",
+      "value": "30.00"
+    },
+    {
+      "fact_id": "OVE-0002-v2-F02",
+      "policy_id": "OVE-0002",
+      "doc_id": "OVE-0002-v2",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "23.1"
+    },
+    {
+      "fact_id": "OVE-0002-v2-F03",
+      "policy_id": "OVE-0002",
+      "doc_id": "OVE-0002-v2",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "5.00"
+    },
+    {
+      "fact_id": "OVE-0002-v2-F04",
+      "policy_id": "OVE-0002",
+      "doc_id": "OVE-0002-v2",
+      "fact_key": "buffer_amount",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "OVE-0003-v1-F01",
+      "policy_id": "OVE-0003",
+      "doc_id": "OVE-0003-v1",
+      "fact_key": "overdraft_fee_cap",
+      "value": "30.00"
+    },
+    {
+      "fact_id": "OVE-0003-v1-F02",
+      "policy_id": "OVE-0003",
+      "doc_id": "OVE-0003-v1",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "39.3"
+    },
+    {
+      "fact_id": "OVE-0003-v1-F03",
+      "policy_id": "OVE-0003",
+      "doc_id": "OVE-0003-v1",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "5.00"
+    },
+    {
+      "fact_id": "OVE-0003-v1-F04",
+      "policy_id": "OVE-0003",
+      "doc_id": "OVE-0003-v1",
+      "fact_key": "buffer_amount",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "OVE-0003-v2-F01",
+      "policy_id": "OVE-0003",
+      "doc_id": "OVE-0003-v2",
+      "fact_key": "overdraft_fee_cap",
+      "value": "30.00"
+    },
+    {
+      "fact_id": "OVE-0003-v2-F02",
+      "policy_id": "OVE-0003",
+      "doc_id": "OVE-0003-v2",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "39.3"
+    },
+    {
+      "fact_id": "OVE-0003-v2-F03",
+      "policy_id": "OVE-0003",
+      "doc_id": "OVE-0003-v2",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "OVE-0003-v2-F04",
+      "policy_id": "OVE-0003",
+      "doc_id": "OVE-0003-v2",
+      "fact_key": "buffer_amount",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "OVE-0004-v1-F01",
+      "policy_id": "OVE-0004",
+      "doc_id": "OVE-0004-v1",
+      "fact_key": "overdraft_fee_cap",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "OVE-0004-v1-F02",
+      "policy_id": "OVE-0004",
+      "doc_id": "OVE-0004-v1",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "27.4"
+    },
+    {
+      "fact_id": "OVE-0004-v1-F03",
+      "policy_id": "OVE-0004",
+      "doc_id": "OVE-0004-v1",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "5.00"
+    },
+    {
+      "fact_id": "OVE-0004-v1-F04",
+      "policy_id": "OVE-0004",
+      "doc_id": "OVE-0004-v1",
+      "fact_key": "buffer_amount",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "OVE-0005-v1-F01",
+      "policy_id": "OVE-0005",
+      "doc_id": "OVE-0005-v1",
+      "fact_key": "overdraft_fee_cap",
+      "value": "30.00"
+    },
+    {
+      "fact_id": "OVE-0005-v1-F02",
+      "policy_id": "OVE-0005",
+      "doc_id": "OVE-0005-v1",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "29.7"
+    },
+    {
+      "fact_id": "OVE-0005-v1-F03",
+      "policy_id": "OVE-0005",
+      "doc_id": "OVE-0005-v1",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "5.00"
+    },
+    {
+      "fact_id": "OVE-0005-v1-F04",
+      "policy_id": "OVE-0005",
+      "doc_id": "OVE-0005-v1",
+      "fact_key": "buffer_amount",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "OVE-0006-v1-F01",
+      "policy_id": "OVE-0006",
+      "doc_id": "OVE-0006-v1",
+      "fact_key": "overdraft_fee_cap",
+      "value": "30.00"
+    },
+    {
+      "fact_id": "OVE-0006-v1-F02",
+      "policy_id": "OVE-0006",
+      "doc_id": "OVE-0006-v1",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "24.7"
+    },
+    {
+      "fact_id": "OVE-0006-v1-F03",
+      "policy_id": "OVE-0006",
+      "doc_id": "OVE-0006-v1",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "5.00"
+    },
+    {
+      "fact_id": "OVE-0006-v1-F04",
+      "policy_id": "OVE-0006",
+      "doc_id": "OVE-0006-v1",
+      "fact_key": "buffer_amount",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "OVE-0007-v1-F01",
+      "policy_id": "OVE-0007",
+      "doc_id": "OVE-0007-v1",
+      "fact_key": "overdraft_fee_cap",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "OVE-0007-v1-F02",
+      "policy_id": "OVE-0007",
+      "doc_id": "OVE-0007-v1",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "34.5"
+    },
+    {
+      "fact_id": "OVE-0007-v1-F03",
+      "policy_id": "OVE-0007",
+      "doc_id": "OVE-0007-v1",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "5.00"
+    },
+    {
+      "fact_id": "OVE-0007-v1-F04",
+      "policy_id": "OVE-0007",
+      "doc_id": "OVE-0007-v1",
+      "fact_key": "buffer_amount",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "OVE-0008-v1-F01",
+      "policy_id": "OVE-0008",
+      "doc_id": "OVE-0008-v1",
+      "fact_key": "overdraft_fee_cap",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "OVE-0008-v1-F02",
+      "policy_id": "OVE-0008",
+      "doc_id": "OVE-0008-v1",
+      "fact_key": "arranged_overdraft_interest_rate",
+      "value": "33.1"
+    },
+    {
+      "fact_id": "OVE-0008-v1-F03",
+      "policy_id": "OVE-0008",
+      "doc_id": "OVE-0008-v1",
+      "fact_key": "unarranged_overdraft_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "OVE-0008-v1-F04",
+      "policy_id": "OVE-0008",
+      "doc_id": "OVE-0008-v1",
+      "fact_key": "buffer_amount",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "SAV-0001-v1-F01",
+      "policy_id": "SAV-0001",
+      "doc_id": "SAV-0001-v1",
+      "fact_key": "interest_rate_aer",
+      "value": "2.43"
+    },
+    {
+      "fact_id": "SAV-0001-v1-F02",
+      "policy_id": "SAV-0001",
+      "doc_id": "SAV-0001-v1",
+      "fact_key": "min_opening_deposit",
+      "value": "100.00"
+    },
+    {
+      "fact_id": "SAV-0001-v1-F03",
+      "policy_id": "SAV-0001",
+      "doc_id": "SAV-0001-v1",
+      "fact_key": "withdrawal_notice_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "SAV-0001-v1-F04",
+      "policy_id": "SAV-0001",
+      "doc_id": "SAV-0001-v1",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "2"
+    },
+    {
+      "fact_id": "SAV-0001-v2-F01",
+      "policy_id": "SAV-0001",
+      "doc_id": "SAV-0001-v2",
+      "fact_key": "interest_rate_aer",
+      "value": "2.43"
+    },
+    {
+      "fact_id": "SAV-0001-v2-F02",
+      "policy_id": "SAV-0001",
+      "doc_id": "SAV-0001-v2",
+      "fact_key": "min_opening_deposit",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "SAV-0001-v2-F03",
+      "policy_id": "SAV-0001",
+      "doc_id": "SAV-0001-v2",
+      "fact_key": "withdrawal_notice_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "SAV-0001-v2-F04",
+      "policy_id": "SAV-0001",
+      "doc_id": "SAV-0001-v2",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "2"
+    },
+    {
+      "fact_id": "SAV-0002-v1-F01",
+      "policy_id": "SAV-0002",
+      "doc_id": "SAV-0002-v1",
+      "fact_key": "interest_rate_aer",
+      "value": "3.03"
+    },
+    {
+      "fact_id": "SAV-0002-v1-F02",
+      "policy_id": "SAV-0002",
+      "doc_id": "SAV-0002-v1",
+      "fact_key": "min_opening_deposit",
+      "value": "100.00"
+    },
+    {
+      "fact_id": "SAV-0002-v1-F03",
+      "policy_id": "SAV-0002",
+      "doc_id": "SAV-0002-v1",
+      "fact_key": "withdrawal_notice_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "SAV-0002-v1-F04",
+      "policy_id": "SAV-0002",
+      "doc_id": "SAV-0002-v1",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "1"
+    },
+    {
+      "fact_id": "SAV-0002-v2-F01",
+      "policy_id": "SAV-0002",
+      "doc_id": "SAV-0002-v2",
+      "fact_key": "interest_rate_aer",
+      "value": "1.72"
+    },
+    {
+      "fact_id": "SAV-0002-v2-F02",
+      "policy_id": "SAV-0002",
+      "doc_id": "SAV-0002-v2",
+      "fact_key": "min_opening_deposit",
+      "value": "1.00"
+    },
+    {
+      "fact_id": "SAV-0002-v2-F03",
+      "policy_id": "SAV-0002",
+      "doc_id": "SAV-0002-v2",
+      "fact_key": "withdrawal_notice_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "SAV-0002-v2-F04",
+      "policy_id": "SAV-0002",
+      "doc_id": "SAV-0002-v2",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "1"
+    },
+    {
+      "fact_id": "SAV-0003-v1-F01",
+      "policy_id": "SAV-0003",
+      "doc_id": "SAV-0003-v1",
+      "fact_key": "interest_rate_aer",
+      "value": "3.56"
+    },
+    {
+      "fact_id": "SAV-0003-v1-F02",
+      "policy_id": "SAV-0003",
+      "doc_id": "SAV-0003-v1",
+      "fact_key": "min_opening_deposit",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "SAV-0003-v1-F03",
+      "policy_id": "SAV-0003",
+      "doc_id": "SAV-0003-v1",
+      "fact_key": "withdrawal_notice_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "SAV-0003-v1-F04",
+      "policy_id": "SAV-0003",
+      "doc_id": "SAV-0003-v1",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "1"
+    },
+    {
+      "fact_id": "SAV-0003-v2-F01",
+      "policy_id": "SAV-0003",
+      "doc_id": "SAV-0003-v2",
+      "fact_key": "interest_rate_aer",
+      "value": "3.71"
+    },
+    {
+      "fact_id": "SAV-0003-v2-F02",
+      "policy_id": "SAV-0003",
+      "doc_id": "SAV-0003-v2",
+      "fact_key": "min_opening_deposit",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "SAV-0003-v2-F03",
+      "policy_id": "SAV-0003",
+      "doc_id": "SAV-0003-v2",
+      "fact_key": "withdrawal_notice_days",
+      "value": "0"
+    },
+    {
+      "fact_id": "SAV-0003-v2-F04",
+      "policy_id": "SAV-0003",
+      "doc_id": "SAV-0003-v2",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "1"
+    },
+    {
+      "fact_id": "SAV-0004-v1-F01",
+      "policy_id": "SAV-0004",
+      "doc_id": "SAV-0004-v1",
+      "fact_key": "interest_rate_aer",
+      "value": "4.67"
+    },
+    {
+      "fact_id": "SAV-0004-v1-F02",
+      "policy_id": "SAV-0004",
+      "doc_id": "SAV-0004-v1",
+      "fact_key": "min_opening_deposit",
+      "value": "25.00"
+    },
+    {
+      "fact_id": "SAV-0004-v1-F03",
+      "policy_id": "SAV-0004",
+      "doc_id": "SAV-0004-v1",
+      "fact_key": "withdrawal_notice_days",
+      "value": "0"
+    },
+    {
+      "fact_id": "SAV-0004-v1-F04",
+      "policy_id": "SAV-0004",
+      "doc_id": "SAV-0004-v1",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "6"
+    },
+    {
+      "fact_id": "SAV-0005-v1-F01",
+      "policy_id": "SAV-0005",
+      "doc_id": "SAV-0005-v1",
+      "fact_key": "interest_rate_aer",
+      "value": "2.33"
+    },
+    {
+      "fact_id": "SAV-0005-v1-F02",
+      "policy_id": "SAV-0005",
+      "doc_id": "SAV-0005-v1",
+      "fact_key": "min_opening_deposit",
+      "value": "50.00"
+    },
+    {
+      "fact_id": "SAV-0005-v1-F03",
+      "policy_id": "SAV-0005",
+      "doc_id": "SAV-0005-v1",
+      "fact_key": "withdrawal_notice_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "SAV-0005-v1-F04",
+      "policy_id": "SAV-0005",
+      "doc_id": "SAV-0005-v1",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "6"
+    },
+    {
+      "fact_id": "SAV-0006-v1-F01",
+      "policy_id": "SAV-0006",
+      "doc_id": "SAV-0006-v1",
+      "fact_key": "interest_rate_aer",
+      "value": "1.96"
+    },
+    {
+      "fact_id": "SAV-0006-v1-F02",
+      "policy_id": "SAV-0006",
+      "doc_id": "SAV-0006-v1",
+      "fact_key": "min_opening_deposit",
+      "value": "100.00"
+    },
+    {
+      "fact_id": "SAV-0006-v1-F03",
+      "policy_id": "SAV-0006",
+      "doc_id": "SAV-0006-v1",
+      "fact_key": "withdrawal_notice_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "SAV-0006-v1-F04",
+      "policy_id": "SAV-0006",
+      "doc_id": "SAV-0006-v1",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "2"
+    },
+    {
+      "fact_id": "SAV-0007-v1-F01",
+      "policy_id": "SAV-0007",
+      "doc_id": "SAV-0007-v1",
+      "fact_key": "interest_rate_aer",
+      "value": "4.25"
+    },
+    {
+      "fact_id": "SAV-0007-v1-F02",
+      "policy_id": "SAV-0007",
+      "doc_id": "SAV-0007-v1",
+      "fact_key": "min_opening_deposit",
+      "value": "50.00"
+    },
+    {
+      "fact_id": "SAV-0007-v1-F03",
+      "policy_id": "SAV-0007",
+      "doc_id": "SAV-0007-v1",
+      "fact_key": "withdrawal_notice_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "SAV-0007-v1-F04",
+      "policy_id": "SAV-0007",
+      "doc_id": "SAV-0007-v1",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "1"
+    },
+    {
+      "fact_id": "SAV-0008-v1-F01",
+      "policy_id": "SAV-0008",
+      "doc_id": "SAV-0008-v1",
+      "fact_key": "interest_rate_aer",
+      "value": "1.84"
+    },
+    {
+      "fact_id": "SAV-0008-v1-F02",
+      "policy_id": "SAV-0008",
+      "doc_id": "SAV-0008-v1",
+      "fact_key": "min_opening_deposit",
+      "value": "50.00"
+    },
+    {
+      "fact_id": "SAV-0008-v1-F03",
+      "policy_id": "SAV-0008",
+      "doc_id": "SAV-0008-v1",
+      "fact_key": "withdrawal_notice_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "SAV-0008-v1-F04",
+      "policy_id": "SAV-0008",
+      "doc_id": "SAV-0008-v1",
+      "fact_key": "max_monthly_withdrawals",
+      "value": "4"
+    },
+    {
+      "fact_id": "CUR-0001-v1-F01",
+      "policy_id": "CUR-0001",
+      "doc_id": "CUR-0001-v1",
+      "fact_key": "monthly_account_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "CUR-0001-v1-F02",
+      "policy_id": "CUR-0001",
+      "doc_id": "CUR-0001-v1",
+      "fact_key": "free_overdraft_buffer",
+      "value": "50.00"
+    },
+    {
+      "fact_id": "CUR-0001-v1-F03",
+      "policy_id": "CUR-0001",
+      "doc_id": "CUR-0001-v1",
+      "fact_key": "card_replacement_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "CUR-0001-v2-F01",
+      "policy_id": "CUR-0001",
+      "doc_id": "CUR-0001-v2",
+      "fact_key": "monthly_account_fee",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CUR-0001-v2-F02",
+      "policy_id": "CUR-0001",
+      "doc_id": "CUR-0001-v2",
+      "fact_key": "free_overdraft_buffer",
+      "value": "50.00"
+    },
+    {
+      "fact_id": "CUR-0001-v2-F03",
+      "policy_id": "CUR-0001",
+      "doc_id": "CUR-0001-v2",
+      "fact_key": "card_replacement_fee",
+      "value": "8.00"
+    },
+    {
+      "fact_id": "CUR-0002-v1-F01",
+      "policy_id": "CUR-0002",
+      "doc_id": "CUR-0002-v1",
+      "fact_key": "monthly_account_fee",
+      "value": "5.00"
+    },
+    {
+      "fact_id": "CUR-0002-v1-F02",
+      "policy_id": "CUR-0002",
+      "doc_id": "CUR-0002-v1",
+      "fact_key": "free_overdraft_buffer",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CUR-0002-v1-F03",
+      "policy_id": "CUR-0002",
+      "doc_id": "CUR-0002-v1",
+      "fact_key": "card_replacement_fee",
+      "value": "5.00"
+    },
+    {
+      "fact_id": "CUR-0002-v2-F01",
+      "policy_id": "CUR-0002",
+      "doc_id": "CUR-0002-v2",
+      "fact_key": "monthly_account_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "CUR-0002-v2-F02",
+      "policy_id": "CUR-0002",
+      "doc_id": "CUR-0002-v2",
+      "fact_key": "free_overdraft_buffer",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CUR-0002-v2-F03",
+      "policy_id": "CUR-0002",
+      "doc_id": "CUR-0002-v2",
+      "fact_key": "card_replacement_fee",
+      "value": "8.00"
+    },
+    {
+      "fact_id": "CUR-0003-v1-F01",
+      "policy_id": "CUR-0003",
+      "doc_id": "CUR-0003-v1",
+      "fact_key": "monthly_account_fee",
+      "value": "2.00"
+    },
+    {
+      "fact_id": "CUR-0003-v1-F02",
+      "policy_id": "CUR-0003",
+      "doc_id": "CUR-0003-v1",
+      "fact_key": "free_overdraft_buffer",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "CUR-0003-v1-F03",
+      "policy_id": "CUR-0003",
+      "doc_id": "CUR-0003-v1",
+      "fact_key": "card_replacement_fee",
+      "value": "8.00"
+    },
+    {
+      "fact_id": "CUR-0003-v2-F01",
+      "policy_id": "CUR-0003",
+      "doc_id": "CUR-0003-v2",
+      "fact_key": "monthly_account_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "CUR-0003-v2-F02",
+      "policy_id": "CUR-0003",
+      "doc_id": "CUR-0003-v2",
+      "fact_key": "free_overdraft_buffer",
+      "value": "20.00"
+    },
+    {
+      "fact_id": "CUR-0003-v2-F03",
+      "policy_id": "CUR-0003",
+      "doc_id": "CUR-0003-v2",
+      "fact_key": "card_replacement_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "CUR-0004-v1-F01",
+      "policy_id": "CUR-0004",
+      "doc_id": "CUR-0004-v1",
+      "fact_key": "monthly_account_fee",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CUR-0004-v1-F02",
+      "policy_id": "CUR-0004",
+      "doc_id": "CUR-0004-v1",
+      "fact_key": "free_overdraft_buffer",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CUR-0004-v1-F03",
+      "policy_id": "CUR-0004",
+      "doc_id": "CUR-0004-v1",
+      "fact_key": "card_replacement_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "CUR-0005-v1-F01",
+      "policy_id": "CUR-0005",
+      "doc_id": "CUR-0005-v1",
+      "fact_key": "monthly_account_fee",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CUR-0005-v1-F02",
+      "policy_id": "CUR-0005",
+      "doc_id": "CUR-0005-v1",
+      "fact_key": "free_overdraft_buffer",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CUR-0005-v1-F03",
+      "policy_id": "CUR-0005",
+      "doc_id": "CUR-0005-v1",
+      "fact_key": "card_replacement_fee",
+      "value": "5.00"
+    },
+    {
+      "fact_id": "CUR-0006-v1-F01",
+      "policy_id": "CUR-0006",
+      "doc_id": "CUR-0006-v1",
+      "fact_key": "monthly_account_fee",
+      "value": "2.00"
+    },
+    {
+      "fact_id": "CUR-0006-v1-F02",
+      "policy_id": "CUR-0006",
+      "doc_id": "CUR-0006-v1",
+      "fact_key": "free_overdraft_buffer",
+      "value": "50.00"
+    },
+    {
+      "fact_id": "CUR-0006-v1-F03",
+      "policy_id": "CUR-0006",
+      "doc_id": "CUR-0006-v1",
+      "fact_key": "card_replacement_fee",
+      "value": "8.00"
+    },
+    {
+      "fact_id": "CUR-0007-v1-F01",
+      "policy_id": "CUR-0007",
+      "doc_id": "CUR-0007-v1",
+      "fact_key": "monthly_account_fee",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "CUR-0007-v1-F02",
+      "policy_id": "CUR-0007",
+      "doc_id": "CUR-0007-v1",
+      "fact_key": "free_overdraft_buffer",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "CUR-0007-v1-F03",
+      "policy_id": "CUR-0007",
+      "doc_id": "CUR-0007-v1",
+      "fact_key": "card_replacement_fee",
+      "value": "8.00"
+    },
+    {
+      "fact_id": "CUR-0008-v1-F01",
+      "policy_id": "CUR-0008",
+      "doc_id": "CUR-0008-v1",
+      "fact_key": "monthly_account_fee",
+      "value": "0.00"
+    },
+    {
+      "fact_id": "CUR-0008-v1-F02",
+      "policy_id": "CUR-0008",
+      "doc_id": "CUR-0008-v1",
+      "fact_key": "free_overdraft_buffer",
+      "value": "10.00"
+    },
+    {
+      "fact_id": "CUR-0008-v1-F03",
+      "policy_id": "CUR-0008",
+      "doc_id": "CUR-0008-v1",
+      "fact_key": "card_replacement_fee",
+      "value": "8.00"
+    },
+    {
+      "fact_id": "PAY-0001-v1-F01",
+      "policy_id": "PAY-0001",
+      "doc_id": "PAY-0001-v1",
+      "fact_key": "dispute_response_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0001-v1-F02",
+      "policy_id": "PAY-0001",
+      "doc_id": "PAY-0001-v1",
+      "fact_key": "provisional_credit_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0001-v1-F03",
+      "policy_id": "PAY-0001",
+      "doc_id": "PAY-0001-v1",
+      "fact_key": "evidence_submission_days",
+      "value": "14"
+    },
+    {
+      "fact_id": "PAY-0001-v2-F01",
+      "policy_id": "PAY-0001",
+      "doc_id": "PAY-0001-v2",
+      "fact_key": "dispute_response_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0001-v2-F02",
+      "policy_id": "PAY-0001",
+      "doc_id": "PAY-0001-v2",
+      "fact_key": "provisional_credit_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "PAY-0001-v2-F03",
+      "policy_id": "PAY-0001",
+      "doc_id": "PAY-0001-v2",
+      "fact_key": "evidence_submission_days",
+      "value": "7"
+    },
+    {
+      "fact_id": "PAY-0002-v1-F01",
+      "policy_id": "PAY-0002",
+      "doc_id": "PAY-0002-v1",
+      "fact_key": "dispute_response_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "PAY-0002-v1-F02",
+      "policy_id": "PAY-0002",
+      "doc_id": "PAY-0002-v1",
+      "fact_key": "provisional_credit_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "PAY-0002-v1-F03",
+      "policy_id": "PAY-0002",
+      "doc_id": "PAY-0002-v1",
+      "fact_key": "evidence_submission_days",
+      "value": "7"
+    },
+    {
+      "fact_id": "PAY-0002-v2-F01",
+      "policy_id": "PAY-0002",
+      "doc_id": "PAY-0002-v2",
+      "fact_key": "dispute_response_days",
+      "value": "20"
+    },
+    {
+      "fact_id": "PAY-0002-v2-F02",
+      "policy_id": "PAY-0002",
+      "doc_id": "PAY-0002-v2",
+      "fact_key": "provisional_credit_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "PAY-0002-v2-F03",
+      "policy_id": "PAY-0002",
+      "doc_id": "PAY-0002-v2",
+      "fact_key": "evidence_submission_days",
+      "value": "14"
+    },
+    {
+      "fact_id": "PAY-0003-v1-F01",
+      "policy_id": "PAY-0003",
+      "doc_id": "PAY-0003-v1",
+      "fact_key": "dispute_response_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0003-v1-F02",
+      "policy_id": "PAY-0003",
+      "doc_id": "PAY-0003-v1",
+      "fact_key": "provisional_credit_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "PAY-0003-v1-F03",
+      "policy_id": "PAY-0003",
+      "doc_id": "PAY-0003-v1",
+      "fact_key": "evidence_submission_days",
+      "value": "21"
+    },
+    {
+      "fact_id": "PAY-0003-v2-F01",
+      "policy_id": "PAY-0003",
+      "doc_id": "PAY-0003-v2",
+      "fact_key": "dispute_response_days",
+      "value": "20"
+    },
+    {
+      "fact_id": "PAY-0003-v2-F02",
+      "policy_id": "PAY-0003",
+      "doc_id": "PAY-0003-v2",
+      "fact_key": "provisional_credit_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0003-v2-F03",
+      "policy_id": "PAY-0003",
+      "doc_id": "PAY-0003-v2",
+      "fact_key": "evidence_submission_days",
+      "value": "21"
+    },
+    {
+      "fact_id": "PAY-0004-v1-F01",
+      "policy_id": "PAY-0004",
+      "doc_id": "PAY-0004-v1",
+      "fact_key": "dispute_response_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0004-v1-F02",
+      "policy_id": "PAY-0004",
+      "doc_id": "PAY-0004-v1",
+      "fact_key": "provisional_credit_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "PAY-0004-v1-F03",
+      "policy_id": "PAY-0004",
+      "doc_id": "PAY-0004-v1",
+      "fact_key": "evidence_submission_days",
+      "value": "21"
+    },
+    {
+      "fact_id": "PAY-0005-v1-F01",
+      "policy_id": "PAY-0005",
+      "doc_id": "PAY-0005-v1",
+      "fact_key": "dispute_response_days",
+      "value": "20"
+    },
+    {
+      "fact_id": "PAY-0005-v1-F02",
+      "policy_id": "PAY-0005",
+      "doc_id": "PAY-0005-v1",
+      "fact_key": "provisional_credit_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "PAY-0005-v1-F03",
+      "policy_id": "PAY-0005",
+      "doc_id": "PAY-0005-v1",
+      "fact_key": "evidence_submission_days",
+      "value": "21"
+    },
+    {
+      "fact_id": "PAY-0006-v1-F01",
+      "policy_id": "PAY-0006",
+      "doc_id": "PAY-0006-v1",
+      "fact_key": "dispute_response_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0006-v1-F02",
+      "policy_id": "PAY-0006",
+      "doc_id": "PAY-0006-v1",
+      "fact_key": "provisional_credit_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0006-v1-F03",
+      "policy_id": "PAY-0006",
+      "doc_id": "PAY-0006-v1",
+      "fact_key": "evidence_submission_days",
+      "value": "21"
+    },
+    {
+      "fact_id": "PAY-0007-v1-F01",
+      "policy_id": "PAY-0007",
+      "doc_id": "PAY-0007-v1",
+      "fact_key": "dispute_response_days",
+      "value": "20"
+    },
+    {
+      "fact_id": "PAY-0007-v1-F02",
+      "policy_id": "PAY-0007",
+      "doc_id": "PAY-0007-v1",
+      "fact_key": "provisional_credit_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0007-v1-F03",
+      "policy_id": "PAY-0007",
+      "doc_id": "PAY-0007-v1",
+      "fact_key": "evidence_submission_days",
+      "value": "14"
+    },
+    {
+      "fact_id": "PAY-0008-v1-F01",
+      "policy_id": "PAY-0008",
+      "doc_id": "PAY-0008-v1",
+      "fact_key": "dispute_response_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0008-v1-F02",
+      "policy_id": "PAY-0008",
+      "doc_id": "PAY-0008-v1",
+      "fact_key": "provisional_credit_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "PAY-0008-v1-F03",
+      "policy_id": "PAY-0008",
+      "doc_id": "PAY-0008-v1",
+      "fact_key": "evidence_submission_days",
+      "value": "7"
+    },
+    {
+      "fact_id": "CHA-0001-v1-F01",
+      "policy_id": "CHA-0001",
+      "doc_id": "CHA-0001-v1",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "CHA-0001-v1-F02",
+      "policy_id": "CHA-0001",
+      "doc_id": "CHA-0001-v1",
+      "fact_key": "merchant_response_days",
+      "value": "14"
+    },
+    {
+      "fact_id": "CHA-0001-v1-F03",
+      "policy_id": "CHA-0001",
+      "doc_id": "CHA-0001-v1",
+      "fact_key": "max_chargeback_amount",
+      "value": "500.00"
+    },
+    {
+      "fact_id": "CHA-0001-v2-F01",
+      "policy_id": "CHA-0001",
+      "doc_id": "CHA-0001-v2",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "CHA-0001-v2-F02",
+      "policy_id": "CHA-0001",
+      "doc_id": "CHA-0001-v2",
+      "fact_key": "merchant_response_days",
+      "value": "7"
+    },
+    {
+      "fact_id": "CHA-0001-v2-F03",
+      "policy_id": "CHA-0001",
+      "doc_id": "CHA-0001-v2",
+      "fact_key": "max_chargeback_amount",
+      "value": "100.00"
+    },
+    {
+      "fact_id": "CHA-0002-v1-F01",
+      "policy_id": "CHA-0002",
+      "doc_id": "CHA-0002-v1",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "120"
+    },
+    {
+      "fact_id": "CHA-0002-v1-F02",
+      "policy_id": "CHA-0002",
+      "doc_id": "CHA-0002-v1",
+      "fact_key": "merchant_response_days",
+      "value": "21"
+    },
+    {
+      "fact_id": "CHA-0002-v1-F03",
+      "policy_id": "CHA-0002",
+      "doc_id": "CHA-0002-v1",
+      "fact_key": "max_chargeback_amount",
+      "value": "100.00"
+    },
+    {
+      "fact_id": "CHA-0002-v2-F01",
+      "policy_id": "CHA-0002",
+      "doc_id": "CHA-0002-v2",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "CHA-0002-v2-F02",
+      "policy_id": "CHA-0002",
+      "doc_id": "CHA-0002-v2",
+      "fact_key": "merchant_response_days",
+      "value": "21"
+    },
+    {
+      "fact_id": "CHA-0002-v2-F03",
+      "policy_id": "CHA-0002",
+      "doc_id": "CHA-0002-v2",
+      "fact_key": "max_chargeback_amount",
+      "value": "500.00"
+    },
+    {
+      "fact_id": "CHA-0003-v1-F01",
+      "policy_id": "CHA-0003",
+      "doc_id": "CHA-0003-v1",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "CHA-0003-v1-F02",
+      "policy_id": "CHA-0003",
+      "doc_id": "CHA-0003-v1",
+      "fact_key": "merchant_response_days",
+      "value": "7"
+    },
+    {
+      "fact_id": "CHA-0003-v1-F03",
+      "policy_id": "CHA-0003",
+      "doc_id": "CHA-0003-v1",
+      "fact_key": "max_chargeback_amount",
+      "value": "500.00"
+    },
+    {
+      "fact_id": "CHA-0003-v2-F01",
+      "policy_id": "CHA-0003",
+      "doc_id": "CHA-0003-v2",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "CHA-0003-v2-F02",
+      "policy_id": "CHA-0003",
+      "doc_id": "CHA-0003-v2",
+      "fact_key": "merchant_response_days",
+      "value": "14"
+    },
+    {
+      "fact_id": "CHA-0003-v2-F03",
+      "policy_id": "CHA-0003",
+      "doc_id": "CHA-0003-v2",
+      "fact_key": "max_chargeback_amount",
+      "value": "1000.00"
+    },
+    {
+      "fact_id": "CHA-0004-v1-F01",
+      "policy_id": "CHA-0004",
+      "doc_id": "CHA-0004-v1",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "CHA-0004-v1-F02",
+      "policy_id": "CHA-0004",
+      "doc_id": "CHA-0004-v1",
+      "fact_key": "merchant_response_days",
+      "value": "21"
+    },
+    {
+      "fact_id": "CHA-0004-v1-F03",
+      "policy_id": "CHA-0004",
+      "doc_id": "CHA-0004-v1",
+      "fact_key": "max_chargeback_amount",
+      "value": "1000.00"
+    },
+    {
+      "fact_id": "CHA-0005-v1-F01",
+      "policy_id": "CHA-0005",
+      "doc_id": "CHA-0005-v1",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "CHA-0005-v1-F02",
+      "policy_id": "CHA-0005",
+      "doc_id": "CHA-0005-v1",
+      "fact_key": "merchant_response_days",
+      "value": "7"
+    },
+    {
+      "fact_id": "CHA-0005-v1-F03",
+      "policy_id": "CHA-0005",
+      "doc_id": "CHA-0005-v1",
+      "fact_key": "max_chargeback_amount",
+      "value": "1000.00"
+    },
+    {
+      "fact_id": "CHA-0006-v1-F01",
+      "policy_id": "CHA-0006",
+      "doc_id": "CHA-0006-v1",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "CHA-0006-v1-F02",
+      "policy_id": "CHA-0006",
+      "doc_id": "CHA-0006-v1",
+      "fact_key": "merchant_response_days",
+      "value": "7"
+    },
+    {
+      "fact_id": "CHA-0006-v1-F03",
+      "policy_id": "CHA-0006",
+      "doc_id": "CHA-0006-v1",
+      "fact_key": "max_chargeback_amount",
+      "value": "500.00"
+    },
+    {
+      "fact_id": "CHA-0007-v1-F01",
+      "policy_id": "CHA-0007",
+      "doc_id": "CHA-0007-v1",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "CHA-0007-v1-F02",
+      "policy_id": "CHA-0007",
+      "doc_id": "CHA-0007-v1",
+      "fact_key": "merchant_response_days",
+      "value": "14"
+    },
+    {
+      "fact_id": "CHA-0007-v1-F03",
+      "policy_id": "CHA-0007",
+      "doc_id": "CHA-0007-v1",
+      "fact_key": "max_chargeback_amount",
+      "value": "500.00"
+    },
+    {
+      "fact_id": "CHA-0008-v1-F01",
+      "policy_id": "CHA-0008",
+      "doc_id": "CHA-0008-v1",
+      "fact_key": "chargeback_filing_window_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "CHA-0008-v1-F02",
+      "policy_id": "CHA-0008",
+      "doc_id": "CHA-0008-v1",
+      "fact_key": "merchant_response_days",
+      "value": "7"
+    },
+    {
+      "fact_id": "CHA-0008-v1-F03",
+      "policy_id": "CHA-0008",
+      "doc_id": "CHA-0008-v1",
+      "fact_key": "max_chargeback_amount",
+      "value": "1000.00"
+    },
+    {
+      "fact_id": "FRA-0001-v1-F01",
+      "policy_id": "FRA-0001",
+      "doc_id": "FRA-0001-v1",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "FRA-0001-v1-F02",
+      "policy_id": "FRA-0001",
+      "doc_id": "FRA-0001-v1",
+      "fact_key": "card_freeze_response_hours",
+      "value": "24"
+    },
+    {
+      "fact_id": "FRA-0001-v1-F03",
+      "policy_id": "FRA-0001",
+      "doc_id": "FRA-0001-v1",
+      "fact_key": "reimbursement_target_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "FRA-0001-v2-F01",
+      "policy_id": "FRA-0001",
+      "doc_id": "FRA-0001-v2",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "FRA-0001-v2-F02",
+      "policy_id": "FRA-0001",
+      "doc_id": "FRA-0001-v2",
+      "fact_key": "card_freeze_response_hours",
+      "value": "24"
+    },
+    {
+      "fact_id": "FRA-0001-v2-F03",
+      "policy_id": "FRA-0001",
+      "doc_id": "FRA-0001-v2",
+      "fact_key": "reimbursement_target_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "FRA-0002-v1-F01",
+      "policy_id": "FRA-0002",
+      "doc_id": "FRA-0002-v1",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "FRA-0002-v1-F02",
+      "policy_id": "FRA-0002",
+      "doc_id": "FRA-0002-v1",
+      "fact_key": "card_freeze_response_hours",
+      "value": "4"
+    },
+    {
+      "fact_id": "FRA-0002-v1-F03",
+      "policy_id": "FRA-0002",
+      "doc_id": "FRA-0002-v1",
+      "fact_key": "reimbursement_target_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "FRA-0002-v2-F01",
+      "policy_id": "FRA-0002",
+      "doc_id": "FRA-0002-v2",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "FRA-0002-v2-F02",
+      "policy_id": "FRA-0002",
+      "doc_id": "FRA-0002-v2",
+      "fact_key": "card_freeze_response_hours",
+      "value": "2"
+    },
+    {
+      "fact_id": "FRA-0002-v2-F03",
+      "policy_id": "FRA-0002",
+      "doc_id": "FRA-0002-v2",
+      "fact_key": "reimbursement_target_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "FRA-0003-v1-F01",
+      "policy_id": "FRA-0003",
+      "doc_id": "FRA-0003-v1",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "FRA-0003-v1-F02",
+      "policy_id": "FRA-0003",
+      "doc_id": "FRA-0003-v1",
+      "fact_key": "card_freeze_response_hours",
+      "value": "24"
+    },
+    {
+      "fact_id": "FRA-0003-v1-F03",
+      "policy_id": "FRA-0003",
+      "doc_id": "FRA-0003-v1",
+      "fact_key": "reimbursement_target_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "FRA-0003-v2-F01",
+      "policy_id": "FRA-0003",
+      "doc_id": "FRA-0003-v2",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "FRA-0003-v2-F02",
+      "policy_id": "FRA-0003",
+      "doc_id": "FRA-0003-v2",
+      "fact_key": "card_freeze_response_hours",
+      "value": "24"
+    },
+    {
+      "fact_id": "FRA-0003-v2-F03",
+      "policy_id": "FRA-0003",
+      "doc_id": "FRA-0003-v2",
+      "fact_key": "reimbursement_target_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "FRA-0004-v1-F01",
+      "policy_id": "FRA-0004",
+      "doc_id": "FRA-0004-v1",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "FRA-0004-v1-F02",
+      "policy_id": "FRA-0004",
+      "doc_id": "FRA-0004-v1",
+      "fact_key": "card_freeze_response_hours",
+      "value": "1"
+    },
+    {
+      "fact_id": "FRA-0004-v1-F03",
+      "policy_id": "FRA-0004",
+      "doc_id": "FRA-0004-v1",
+      "fact_key": "reimbursement_target_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "FRA-0005-v1-F01",
+      "policy_id": "FRA-0005",
+      "doc_id": "FRA-0005-v1",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "90"
+    },
+    {
+      "fact_id": "FRA-0005-v1-F02",
+      "policy_id": "FRA-0005",
+      "doc_id": "FRA-0005-v1",
+      "fact_key": "card_freeze_response_hours",
+      "value": "2"
+    },
+    {
+      "fact_id": "FRA-0005-v1-F03",
+      "policy_id": "FRA-0005",
+      "doc_id": "FRA-0005-v1",
+      "fact_key": "reimbursement_target_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "FRA-0006-v1-F01",
+      "policy_id": "FRA-0006",
+      "doc_id": "FRA-0006-v1",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "FRA-0006-v1-F02",
+      "policy_id": "FRA-0006",
+      "doc_id": "FRA-0006-v1",
+      "fact_key": "card_freeze_response_hours",
+      "value": "1"
+    },
+    {
+      "fact_id": "FRA-0006-v1-F03",
+      "policy_id": "FRA-0006",
+      "doc_id": "FRA-0006-v1",
+      "fact_key": "reimbursement_target_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "FRA-0007-v1-F01",
+      "policy_id": "FRA-0007",
+      "doc_id": "FRA-0007-v1",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "FRA-0007-v1-F02",
+      "policy_id": "FRA-0007",
+      "doc_id": "FRA-0007-v1",
+      "fact_key": "card_freeze_response_hours",
+      "value": "1"
+    },
+    {
+      "fact_id": "FRA-0007-v1-F03",
+      "policy_id": "FRA-0007",
+      "doc_id": "FRA-0007-v1",
+      "fact_key": "reimbursement_target_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "FRA-0008-v1-F01",
+      "policy_id": "FRA-0008",
+      "doc_id": "FRA-0008-v1",
+      "fact_key": "fraud_report_deadline_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "FRA-0008-v1-F02",
+      "policy_id": "FRA-0008",
+      "doc_id": "FRA-0008-v1",
+      "fact_key": "card_freeze_response_hours",
+      "value": "2"
+    },
+    {
+      "fact_id": "FRA-0008-v1-F03",
+      "policy_id": "FRA-0008",
+      "doc_id": "FRA-0008-v1",
+      "fact_key": "reimbursement_target_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "COM-0001-v1-F01",
+      "policy_id": "COM-0001",
+      "doc_id": "COM-0001-v1",
+      "fact_key": "acknowledgement_days",
+      "value": "3"
+    },
+    {
+      "fact_id": "COM-0001-v1-F02",
+      "policy_id": "COM-0001",
+      "doc_id": "COM-0001-v1",
+      "fact_key": "final_response_days",
+      "value": "40"
+    },
+    {
+      "fact_id": "COM-0001-v1-F03",
+      "policy_id": "COM-0001",
+      "doc_id": "COM-0001-v1",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "182"
+    },
+    {
+      "fact_id": "COM-0001-v2-F01",
+      "policy_id": "COM-0001",
+      "doc_id": "COM-0001-v2",
+      "fact_key": "acknowledgement_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "COM-0001-v2-F02",
+      "policy_id": "COM-0001",
+      "doc_id": "COM-0001-v2",
+      "fact_key": "final_response_days",
+      "value": "40"
+    },
+    {
+      "fact_id": "COM-0001-v2-F03",
+      "policy_id": "COM-0001",
+      "doc_id": "COM-0001-v2",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "180"
+    },
+    {
+      "fact_id": "COM-0002-v1-F01",
+      "policy_id": "COM-0002",
+      "doc_id": "COM-0002-v1",
+      "fact_key": "acknowledgement_days",
+      "value": "3"
+    },
+    {
+      "fact_id": "COM-0002-v1-F02",
+      "policy_id": "COM-0002",
+      "doc_id": "COM-0002-v1",
+      "fact_key": "final_response_days",
+      "value": "40"
+    },
+    {
+      "fact_id": "COM-0002-v1-F03",
+      "policy_id": "COM-0002",
+      "doc_id": "COM-0002-v1",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "182"
+    },
+    {
+      "fact_id": "COM-0002-v2-F01",
+      "policy_id": "COM-0002",
+      "doc_id": "COM-0002-v2",
+      "fact_key": "acknowledgement_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "COM-0002-v2-F02",
+      "policy_id": "COM-0002",
+      "doc_id": "COM-0002-v2",
+      "fact_key": "final_response_days",
+      "value": "40"
+    },
+    {
+      "fact_id": "COM-0002-v2-F03",
+      "policy_id": "COM-0002",
+      "doc_id": "COM-0002-v2",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "180"
+    },
+    {
+      "fact_id": "COM-0003-v1-F01",
+      "policy_id": "COM-0003",
+      "doc_id": "COM-0003-v1",
+      "fact_key": "acknowledgement_days",
+      "value": "3"
+    },
+    {
+      "fact_id": "COM-0003-v1-F02",
+      "policy_id": "COM-0003",
+      "doc_id": "COM-0003-v1",
+      "fact_key": "final_response_days",
+      "value": "56"
+    },
+    {
+      "fact_id": "COM-0003-v1-F03",
+      "policy_id": "COM-0003",
+      "doc_id": "COM-0003-v1",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "180"
+    },
+    {
+      "fact_id": "COM-0003-v2-F01",
+      "policy_id": "COM-0003",
+      "doc_id": "COM-0003-v2",
+      "fact_key": "acknowledgement_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "COM-0003-v2-F02",
+      "policy_id": "COM-0003",
+      "doc_id": "COM-0003-v2",
+      "fact_key": "final_response_days",
+      "value": "40"
+    },
+    {
+      "fact_id": "COM-0003-v2-F03",
+      "policy_id": "COM-0003",
+      "doc_id": "COM-0003-v2",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "180"
+    },
+    {
+      "fact_id": "COM-0004-v1-F01",
+      "policy_id": "COM-0004",
+      "doc_id": "COM-0004-v1",
+      "fact_key": "acknowledgement_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "COM-0004-v1-F02",
+      "policy_id": "COM-0004",
+      "doc_id": "COM-0004-v1",
+      "fact_key": "final_response_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "COM-0004-v1-F03",
+      "policy_id": "COM-0004",
+      "doc_id": "COM-0004-v1",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "180"
+    },
+    {
+      "fact_id": "COM-0005-v1-F01",
+      "policy_id": "COM-0005",
+      "doc_id": "COM-0005-v1",
+      "fact_key": "acknowledgement_days",
+      "value": "3"
+    },
+    {
+      "fact_id": "COM-0005-v1-F02",
+      "policy_id": "COM-0005",
+      "doc_id": "COM-0005-v1",
+      "fact_key": "final_response_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "COM-0005-v1-F03",
+      "policy_id": "COM-0005",
+      "doc_id": "COM-0005-v1",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "182"
+    },
+    {
+      "fact_id": "COM-0006-v1-F01",
+      "policy_id": "COM-0006",
+      "doc_id": "COM-0006-v1",
+      "fact_key": "acknowledgement_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "COM-0006-v1-F02",
+      "policy_id": "COM-0006",
+      "doc_id": "COM-0006-v1",
+      "fact_key": "final_response_days",
+      "value": "40"
+    },
+    {
+      "fact_id": "COM-0006-v1-F03",
+      "policy_id": "COM-0006",
+      "doc_id": "COM-0006-v1",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "180"
+    },
+    {
+      "fact_id": "COM-0007-v1-F01",
+      "policy_id": "COM-0007",
+      "doc_id": "COM-0007-v1",
+      "fact_key": "acknowledgement_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "COM-0007-v1-F02",
+      "policy_id": "COM-0007",
+      "doc_id": "COM-0007-v1",
+      "fact_key": "final_response_days",
+      "value": "40"
+    },
+    {
+      "fact_id": "COM-0007-v1-F03",
+      "policy_id": "COM-0007",
+      "doc_id": "COM-0007-v1",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "182"
+    },
+    {
+      "fact_id": "COM-0008-v1-F01",
+      "policy_id": "COM-0008",
+      "doc_id": "COM-0008-v1",
+      "fact_key": "acknowledgement_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "COM-0008-v1-F02",
+      "policy_id": "COM-0008",
+      "doc_id": "COM-0008-v1",
+      "fact_key": "final_response_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "COM-0008-v1-F03",
+      "policy_id": "COM-0008",
+      "doc_id": "COM-0008-v1",
+      "fact_key": "escalation_to_ombudsman_days",
+      "value": "180"
+    },
+    {
+      "fact_id": "VUL-0001-v1-F01",
+      "policy_id": "VUL-0001",
+      "doc_id": "VUL-0001-v1",
+      "fact_key": "priority_response_hours",
+      "value": "2"
+    },
+    {
+      "fact_id": "VUL-0001-v1-F02",
+      "policy_id": "VUL-0001",
+      "doc_id": "VUL-0001-v1",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "VUL-0001-v1-F03",
+      "policy_id": "VUL-0001",
+      "doc_id": "VUL-0001-v1",
+      "fact_key": "breathing_space_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "VUL-0001-v2-F01",
+      "policy_id": "VUL-0001",
+      "doc_id": "VUL-0001-v2",
+      "fact_key": "priority_response_hours",
+      "value": "4"
+    },
+    {
+      "fact_id": "VUL-0001-v2-F02",
+      "policy_id": "VUL-0001",
+      "doc_id": "VUL-0001-v2",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "VUL-0001-v2-F03",
+      "policy_id": "VUL-0001",
+      "doc_id": "VUL-0001-v2",
+      "fact_key": "breathing_space_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "VUL-0002-v1-F01",
+      "policy_id": "VUL-0002",
+      "doc_id": "VUL-0002-v1",
+      "fact_key": "priority_response_hours",
+      "value": "2"
+    },
+    {
+      "fact_id": "VUL-0002-v1-F02",
+      "policy_id": "VUL-0002",
+      "doc_id": "VUL-0002-v1",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "VUL-0002-v1-F03",
+      "policy_id": "VUL-0002",
+      "doc_id": "VUL-0002-v1",
+      "fact_key": "breathing_space_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "VUL-0002-v2-F01",
+      "policy_id": "VUL-0002",
+      "doc_id": "VUL-0002-v2",
+      "fact_key": "priority_response_hours",
+      "value": "4"
+    },
+    {
+      "fact_id": "VUL-0002-v2-F02",
+      "policy_id": "VUL-0002",
+      "doc_id": "VUL-0002-v2",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "VUL-0002-v2-F03",
+      "policy_id": "VUL-0002",
+      "doc_id": "VUL-0002-v2",
+      "fact_key": "breathing_space_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "VUL-0003-v1-F01",
+      "policy_id": "VUL-0003",
+      "doc_id": "VUL-0003-v1",
+      "fact_key": "priority_response_hours",
+      "value": "1"
+    },
+    {
+      "fact_id": "VUL-0003-v1-F02",
+      "policy_id": "VUL-0003",
+      "doc_id": "VUL-0003-v1",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "VUL-0003-v1-F03",
+      "policy_id": "VUL-0003",
+      "doc_id": "VUL-0003-v1",
+      "fact_key": "breathing_space_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "VUL-0003-v2-F01",
+      "policy_id": "VUL-0003",
+      "doc_id": "VUL-0003-v2",
+      "fact_key": "priority_response_hours",
+      "value": "1"
+    },
+    {
+      "fact_id": "VUL-0003-v2-F02",
+      "policy_id": "VUL-0003",
+      "doc_id": "VUL-0003-v2",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "VUL-0003-v2-F03",
+      "policy_id": "VUL-0003",
+      "doc_id": "VUL-0003-v2",
+      "fact_key": "breathing_space_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "VUL-0004-v1-F01",
+      "policy_id": "VUL-0004",
+      "doc_id": "VUL-0004-v1",
+      "fact_key": "priority_response_hours",
+      "value": "4"
+    },
+    {
+      "fact_id": "VUL-0004-v1-F02",
+      "policy_id": "VUL-0004",
+      "doc_id": "VUL-0004-v1",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "VUL-0004-v1-F03",
+      "policy_id": "VUL-0004",
+      "doc_id": "VUL-0004-v1",
+      "fact_key": "breathing_space_days",
+      "value": "30"
+    },
+    {
+      "fact_id": "VUL-0005-v1-F01",
+      "policy_id": "VUL-0005",
+      "doc_id": "VUL-0005-v1",
+      "fact_key": "priority_response_hours",
+      "value": "4"
+    },
+    {
+      "fact_id": "VUL-0005-v1-F02",
+      "policy_id": "VUL-0005",
+      "doc_id": "VUL-0005-v1",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "VUL-0005-v1-F03",
+      "policy_id": "VUL-0005",
+      "doc_id": "VUL-0005-v1",
+      "fact_key": "breathing_space_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "VUL-0006-v1-F01",
+      "policy_id": "VUL-0006",
+      "doc_id": "VUL-0006-v1",
+      "fact_key": "priority_response_hours",
+      "value": "4"
+    },
+    {
+      "fact_id": "VUL-0006-v1-F02",
+      "policy_id": "VUL-0006",
+      "doc_id": "VUL-0006-v1",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "10"
+    },
+    {
+      "fact_id": "VUL-0006-v1-F03",
+      "policy_id": "VUL-0006",
+      "doc_id": "VUL-0006-v1",
+      "fact_key": "breathing_space_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "VUL-0007-v1-F01",
+      "policy_id": "VUL-0007",
+      "doc_id": "VUL-0007-v1",
+      "fact_key": "priority_response_hours",
+      "value": "2"
+    },
+    {
+      "fact_id": "VUL-0007-v1-F02",
+      "policy_id": "VUL-0007",
+      "doc_id": "VUL-0007-v1",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "15"
+    },
+    {
+      "fact_id": "VUL-0007-v1-F03",
+      "policy_id": "VUL-0007",
+      "doc_id": "VUL-0007-v1",
+      "fact_key": "breathing_space_days",
+      "value": "60"
+    },
+    {
+      "fact_id": "VUL-0008-v1-F01",
+      "policy_id": "VUL-0008",
+      "doc_id": "VUL-0008-v1",
+      "fact_key": "priority_response_hours",
+      "value": "4"
+    },
+    {
+      "fact_id": "VUL-0008-v1-F02",
+      "policy_id": "VUL-0008",
+      "doc_id": "VUL-0008-v1",
+      "fact_key": "third_party_authority_processing_days",
+      "value": "5"
+    },
+    {
+      "fact_id": "VUL-0008-v1-F03",
+      "policy_id": "VUL-0008",
+      "doc_id": "VUL-0008-v1",
+      "fact_key": "breathing_space_days",
+      "value": "30"
+    }
+  ]
+}
